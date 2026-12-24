@@ -10,7 +10,7 @@ repository = "https://github.com/HON95/prometheus-nut-exporter"
 edition = "2021"
 
 [dependencies]
-tokio = { version = "1.54.*", features = ["full"] }
+tokio = { version = "1.55.*", features = ["full"] }
 hyper = { version = "0.14.*", default-features = false, features = ["server", "http1", "tcp"] }
 chrono = "0.4.*"
 url = "2.5.*"
